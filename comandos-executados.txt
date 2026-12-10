@@ -1,0 +1,26 @@
+﻿docker --version
+docker compose version
+docker ps
+docker run hello-world
+docker run hello-world
+docker run -d --name web -p 8080:80 nginx:alpine
+cd 01-primeiro-container
+docker build -t meu-site .
+docker run -d -p 8081:80 meu-site
+dir
+cd aula-devops-redes-main\01-primeiro-container
+docker build -t meu-site .
+docker run -d -p 8081:80 meu-site
+cd ..\02-servicos-conversando
+docker compose up -d --build
+docker compose ps
+docker network ls
+docker network inspect 02-servicos-conversando_default
+docker compose exec web python -c "import socket; print(socket.gethostbyname('redis'))"
+docker compose up -d --scale web=3
+docker compose down
+cd ..\03-monitoramento
+docker compose up -d --build
+cd D:\Users\20261144030037\Downloads\aula-devops-redes-main\aula-devops-redes-main
+Get-History | Select-Object -ExpandProperty CommandLine | Out-File -Encoding utf8 comandos-executados.txt
+cd D:\Users\20261144030037\Downloads\aula-devops-redes-main\aula-devops-redes-main
